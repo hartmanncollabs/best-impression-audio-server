@@ -2,6 +2,8 @@
 
 Real audio comparison API using MFCC extraction and Dynamic Time Warping for the Best Impression mobile game.
 
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/template/new?template=https://github.com/hartmanncollabs/best-impression-audio-server)
+
 ## Endpoints
 
 ### `POST /api/compare-audio`
